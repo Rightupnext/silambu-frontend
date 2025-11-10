@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+
+/* ================================
+   Global Styles
+   ================================ */
+:root {
+   font-family: "Poppins", sans-serif;
+   line-height: 1.5;
+   font-weight: 400;
+   color: #656565;
+   background-color: #ffffff;
+   font-synthesis: none;
+   text-rendering: optimizeLegibility;
+   -webkit-font-smoothing: antialiased;
+   -moz-osx-font-smoothing: grayscale;
+}
+
+body,
+/* .ant-typography, */
+/* .ant-btn, */
+.ant-input,
+.ant-select-selector,
+.ant-menu {
+   font-family: 'Poppins', sans-serif !important;
+   margin: 0;
+   overflow-x: hidden !important;
+}
+
+
+
+.marquee-wrapper {
+  display: flex;
+  overflow: hidden;
+}
+
+.marquee-content {
+  display: flex;
+  animation: marquee 20s linear infinite;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%); /* move half of the content width */
+  }
+}
+
+.marquee-content span {
+  white-space: nowrap;
+  flex-shrink: 0;
+}
